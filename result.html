@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Result</title>
+  
+  <style>
+    h1 {
+      font-size: 8em;
+      font-family: Arial, Helvetica, sans-serif;
+      color: black;
+      text-shadow:  2px 2px 4px rgba(0,0,0,0.3);;
+    }
+    
+    body {
+      background-image: url(images/funny-patrick-gvkea4qivf9xzzn0.jpg);
+    }
+
+    #emoji {
+      font-size: 6em;
+      display: flex;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Idk. just look outside <br> </h1>
+  
+  <script>
+     // 1. Get data from URL
+    const params = new URLSearchParams(window.location.search);
+
+    // 2. Extract "text"
+    const value = params.get("text");
+
+    // 3. Show it on the page
+    document.getElementById("output").textContent = value;
+  </script>
+</body>
+</html>
